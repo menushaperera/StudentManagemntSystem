@@ -1,0 +1,15 @@
+E:\Projects\Student Management System\Student Management System\bin\Debug\Student Management System.exe.config
+E:\Projects\Student Management System\Student Management System\bin\Debug\Student Management System.exe
+E:\Projects\Student Management System\Student Management System\bin\Debug\Student Management System.pdb
+E:\Projects\Student Management System\Student Management System\obj\Debug\Student Management System.csproj.AssemblyReference.cache
+E:\Projects\Student Management System\Student Management System\obj\Debug\Student Management System.csproj.SuggestedBindingRedirects.cache
+E:\Projects\Student Management System\Student Management System\obj\Debug\Student_Management_System.Properties.Resources.resources
+E:\Projects\Student Management System\Student Management System\obj\Debug\Student Management System.csproj.GenerateResource.cache
+E:\Projects\Student Management System\Student Management System\obj\Debug\Student Management System.csproj.CoreCompileInputs.cache
+E:\Projects\Student Management System\Student Management System\obj\Debug\Student Management System.exe
+E:\Projects\Student Management System\Student Management System\obj\Debug\Student Management System.pdb
+E:\Projects\Student Management System\Student Management System\obj\Debug\Student_Management_System.Login.resources
+E:\Projects\Student Management System\Student Management System\obj\Debug\Student_Management_System.Application.resources
+E:\Programs\Student Management System\Student Management System\Student Management System\obj\Debug\Student Management System.csproj.AssemblyReference.cache
+E:\Programs\Student Management System\Student Management System\Student Management System\obj\Debug\Student Management System.exe
+E:\Programs\Student Management System\Student Management System\Student Management System\obj\Debug\Student Management System.pdb
